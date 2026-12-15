@@ -1,0 +1,187 @@
+@media all and (min-width:560px){
+div{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+header {
+    background-color: maroon;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px 20px 0px 0px;
+    color: rgb(0, 0, 0);   
+}
+
+#bor {
+    font-size: 35px;
+    font-weight: bold;
+}
+#h1{
+    display: none;
+}
+
+nav {
+    
+    background-color: rgb(12, 8, 8);
+    border-radius: 0px 0px 20px 20px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0px;
+    padding: 15px;
+}
+
+nav ul li {
+    display: inline-block;
+    width: 150px;
+    height: 30px;
+    text-align: center;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: aliceblue;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: rgb(42, 53, 173);
+}
+
+main {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    margin-top: 20px;
+    gap: 25px;
+}
+
+main section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    flex: 1;
+    padding: 20px;
+    margin: 5px;
+}
+
+main section:hover {
+    background-color: rgba(165, 42, 42, 0.333);
+    border-radius: 20px;
+}
+section h2 {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 15px;
+}
+section p {
+    font-size: 17px;
+    margin: 15px;
+}
+
+ section button {
+    width: 90%;
+    border-radius: 50px;
+    background-color: rgba(131, 6, 6, 0.749);
+    padding: 12px;
+    border: 1px solid maroon;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: rgb(248, 185, 12);
+}
+
+aside {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: bisque;
+    text-align: center;
+    width: 230px;
+    padding: 30px;
+    border-radius: 15px;
+}
+aside button{
+    background-color: rgb(230, 171, 83);
+    width: 90%;
+    padding: 12px;
+    border: 1px solid rgb(19, 19, 19);
+}
+
+footer {
+     background-color: maroon;
+    border-radius: 20px;
+    text-align: center;
+    position: sticky;
+    bottom: 0;
+    z-index: 1000;
+}
+}
+@media all  and (max-width:560px){
+#bor{
+    display: none;
+}
+header h1 {
+    border-radius: 20px 20px 0px 0px;
+    background-color: brown;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 0%;
+    text-align: center;
+}
+nav {
+    background-color: rgb(0, 0, 0);
+    border-radius: 0px 0px 20px 20px;
+    padding: 15px;
+    
+}
+
+nav ul li {
+    height: 30px;
+     list-style: none;
+}
+
+nav ul li a {
+   
+    text-decoration: none;
+    color: aliceblue;
+}
+
+nav ul li a:hover {
+    color: rgb(42, 53, 173);
+}
+
+main {
+    text-align: center;
+    
+}
+section{
+    height: 25px;
+}
+
+main section:hover {
+    background-color: rgba(165, 42, 42, 0.333);
+    border-radius: 20px;
+}
+img{
+    display: none;
+}
+button{
+    display: none;
+}
+p{
+    display: none;
+}
+aside{
+    display: none;
+}
+
+}
